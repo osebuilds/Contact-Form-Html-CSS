@@ -1,0 +1,140 @@
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    padding: 2rem 1rem;
+    display: grid;
+    place-items: center;
+    background-image: url(images/backgroundimg.jpg);
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-family: Arial, sans-serif;
+}
+
+section {
+    background-color: rgba(255, 255, 255, 0.788);
+    width: 100%;
+    max-width: 700px;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 3px 5px 10px rgba(0, 0, 0, 0.24), -3px -5px 10px rgba(0, 0, 0, 0.24);
+}
+
+h1 {
+    margin-bottom: 1.5rem;
+    color: #263238;
+    font-size: 2rem;
+}
+
+.input-forms {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    width: 100%;
+}
+
+.first-last-names {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.names {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 100%;
+}
+
+label, legend {
+    color: #37474f;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #d0d9de;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    outline: none;
+    margin-top: 10px;
+}
+
+#message-text{
+    margin-bottom: 55px;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #14b8a6;
+    box-shadow: 0 0 0 2px rgba(20, 184, 166, 0.12);
+}
+
+fieldset {
+    border: 1px solid #d0d9de;
+    border-radius: 6px;
+    padding: 1rem;
+}
+
+fieldset label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-top: 0.7rem;
+    margin-right: 1rem;
+}
+
+.message {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+textarea {
+    min-height: 100px;
+    resize: none;
+}
+
+
+input[type="checkbox"],
+input[type="radio"] {
+    accent-color: #14b8a6;
+}
+
+button {
+    width: 100%;
+    padding: 0.9rem;
+    border: none;
+    border-radius: 6px;
+    background-color: #14b8a6;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #0f9488;
+}
+
+@media (max-width: 550px) {
+    .first-last-names {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 1.5rem;
+    }
+}

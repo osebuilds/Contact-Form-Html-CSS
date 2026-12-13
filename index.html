@@ -1,0 +1,67 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <title>Contact Us</title>
+        <main>
+            <section>
+            <h1>Contact Us</h1>
+
+                <form class="input-forms">
+                    <div class="first-last-names">
+                    
+                    <label for="first-name-text"> First Name *
+                        <input type="text" id="first-name-text" required> 
+                    </label>
+
+                    <label for="last-name-text"> Last Name *
+                        <input type="text" id="last-name-text" required> 
+                    </label>
+                    
+                    </div>
+
+                    <div class="names">
+                    <label for="last-name-text"> Email Address *
+                        <input type="email" id="last-name-text" required> 
+                    </label>
+                    </div>
+
+                    <fieldset>
+                        <legend>Query Type</legend>
+                        <div class="query">
+                        <label for="general-enquiry">
+                            <input type="radio" id="general-enquiry" name="radioBtn"> General Enquiry
+                        </label>
+
+                        <label for="support-request">
+                            <input type="radio" id="support-request" name="radioBtn"> Support Request
+                        </label>
+                        </div>
+                    </fieldset>
+
+                    <div class="message">
+                    <label for="message-text"> Message *
+                        <textarea id="message-text"></textarea> 
+                    </label>
+
+                    <label for="check-box"> 
+                        <input type="checkbox" id="check-box" name="agree"> I consent to being contacted by the team *
+                    </label> 
+                    </div>
+
+                    <button id="submit-button">Submit</button>
+                    
+
+                </form>
+            </section>
+        </main>
+
+
+
+    </body>
+    </html>
